@@ -9,9 +9,9 @@ The WordPress Starter Theme 2 is based on Bootstrap 4.x, with a complete set of 
 - The WordPress Starter Theme requires [Pinegrow PRO with WordPress builder](https://pinegrow.com/), it will not work without it.
 
 
-## Demonstration site
+## Documentation
 
-You can visit and discover the latest version of the WordPress Starter Theme 2 by visiting our demonstation site: [https://st2demo.pinegrow.com/](https://st2demo.pinegrow.com/)
+Read the WordPress Starter Theme 2 documentation on the Pinegrow website: [https://pinegrow.com/docs/wordpress/pinegrow-wordpress-starter-theme-2/](https://pinegrow.com/docs/wordpress/pinegrow-wordpress-starter-theme-2/)
 
 
 ## Inspiration
